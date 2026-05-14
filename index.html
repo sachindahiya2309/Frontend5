@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butusic - Illustrations Exhibition</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font suggestion: Anton or Impact for the logo, Inter for body -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- TOP LEFT: Character 1 -->
+        <div class="card purple-bg char-box">
+            <img src="https://i.pinimg.com/736x/6b/23/ac/6b23ac6c017810590ff90c387af46aa6.jpg" alt="Illustration" class="cover-img">
+        </div>
+
+        <!-- TOP CENTER: Spinning Circle -->
+        <div class="card dark-bg flex-center">
+            <div class="rotating-text">
+                <div class="flower-icon">✿</div>
+                <svg viewBox="0 0 100 100">
+                    <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent"/>
+                    <text>
+                        <textPath href="#circlePath">MORE CASES • MORE CASES • MORE CASES • </textPath>
+                    </text>
+                </svg>
+            </div>
+        </div>
+
+        <!-- MIDDLE LEFT: Main Logo Card -->
+        <div class="card dark-bg border-lime logo-card">
+            <h1 class="logo">BUTUSIC</h1>
+            <p class="subtitle">ILLUSTRATIONS<br>EXHIBITION</p>
+            <div class="bitcoin-tag">
+                <div class="b-icon">₿</div>
+                <span>We accept more than just bitcoins</span>
+            </div>
+            <div class="barcode">|||| || ||||| ||| || ||||</div>
+        </div>
+
+        <!-- CENTER: Exhibition Info -->
+        <div class="card dark-bg info-card">
+            <div class="location">
+                <span class="dot"></span> 1217 PURRWEB STREET, LA
+            </div>
+            <h3>FIRST EXHIBITION OF ILLUSTRATIONS OFFLINE</h3>
+            <p class="link-text">BUTUSIC.COM/EXHIBITION</p>
+        </div>
+
+        <!-- RIGHT: Navigation Menu -->
+        <div class="card dark-bg menu-card">
+            <ul>
+                <li><span class="icon">⊞</span> CATEGORIES</li>
+                <li><span class="icon">💳</span> PAYMENT</li>
+                <li><span class="icon">👤</span> AUTHORS</li>
+                <li class="active"><span class="icon">⚒</span> AUCTION <span class="purple-dot"></span></li>
+                <li><span class="icon">📈</span> SALES</li>
+                <li><span class="icon">☆</span> REVIEWS</li>
+            </ul>
+            <div class="contact-link">✉ CONTACTS</div>
+        </div>
+
+        <!-- TOP RIGHT: Small Purple Badges -->
+        <div class="card purple-gradient badge-card">
+            <div class="badge-item">
+                <span class="emoji">☺</span>
+                <p>Only exclusive illustrations</p>
+            </div>
+            <div class="divider"></div>
+            <div class="badge-item">
+                <span class="emoji">📦</span>
+                <p>We do not sell works on stock</p>
+            </div>
+        </div>
+
+        <!-- LARGE RIGHT: Character 2 -->
+        <div class="card lime-bg char-box-large">
+             <img src="https://i.pinimg.com/1200x/97/65/94/976594c076432b188b413250b8bcc0ef.jpg" alt="Illustration Large" class="cover-img">
+        </div>
+
+        <!-- BOTTOM LEFT: Awards & App Store -->
+        <div class="awards-group">
+            <div class="card dark-bg award-icons">
+                <span>🎖</span><span>🎖</span><span>🎖</span><span>🎖</span>
+            </div>
+            <div class="card lime-bg app-card">
+                <div class="qr-code"></div>
+                <div class="app-text">
+                    <strong>APPSTORE ↗</strong>
+                    <p>Download the app and get 10% off your first purchase</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTTOM RIGHT: Authors Stats -->
+        <div class="card white-bg stats-card">
+            <div class="stats-left">
+                <h2>ONLY THE BEST AUTHORS</h2>
+                <p>184 guys with a unique vision</p>
+            </div>
+            <div class="stats-right">
+                <div class="rating">4.97</div>
+                <div class="stars">★★★★☆</div>
+                <button class="btn-purple">BEST REVIEWS <span>›</span></button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
